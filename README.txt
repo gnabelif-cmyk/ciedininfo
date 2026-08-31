@@ -1,23 +1,21 @@
-CIEDIN 2.0 — version améliorée
+CIEDIN 3.0 — REFONTE COMPLÈTE
 ================================
-Fichier principal : index.html
+Version statique prête pour Vercel/Netlify.
 
-Améliorations :
-- nouvelle mise en valeur du Sommet Constitutif du 12 septembre 2026
-- navigation enrichie avec Sommet 2026
-- menu mobile
-- meilleure hiérarchie typographique et boutons
-- cartes et statistiques plus modernes
-- métadonnées SEO / partage social
-- responsive mobile renforcé
+Contenu :
+- nouvelle page d'accueil institutionnelle
+- identité bleu nuit / or
+- navigation responsive mobile
+- présentation CIEDIN
+- 8 départements
+- espace Nations
+- Sommet Constitutif du 12 septembre 2026
+- CIEDIN-TV
+- formulaire d'adhésion
+- newsletter
+- footer institutionnel
 
-Déploiement Netlify :
-1. Remplacez l'ancien index.html par celui-ci dans le dépôt.
-2. Commit/push vers GitHub.
-3. Netlify redéploiera le site si le dépôt est connecté.
-
-Sécurité :
-L'espace Administration/RH du fichier d'origine utilise un code d'accès côté navigateur.
-Ce mécanisme n'est pas adapté à une vraie administration sécurisée. Il faudra le remplacer
-par une authentification serveur (Netlify Identity, Supabase/Auth0/Clerk, etc.) avant usage
-avec de vraies données sensibles.
+IMPORTANT :
+Le formulaire d'adhésion et l'administration sont des interfaces de démonstration.
+Pour des données réelles, il faut ajouter une base de données et une authentification serveur.
+Le code d'accès d'une administration ne doit jamais être stocké directement dans le JavaScript public.
